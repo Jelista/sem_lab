@@ -5,7 +5,7 @@ on: push
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: staging   # change to production when needed
+    environment: staging  
 
     steps:
       - name: Use API Key
