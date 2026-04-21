@@ -1,0 +1,15 @@
+name: Secure Config
+
+on: push
+
+jobs:
+  config:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Use secrets safely
+        env:
+          DB_USER: admin
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+        run: |
+          echo "Connecting to DB"
